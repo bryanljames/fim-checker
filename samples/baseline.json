@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-29T23:19:51.223303+00:00",
+  "root": "C:\\Users\\Bryan\\Documents\\Projects\\Cyber\\Python\\fim-checker\\tests\\fixtures\\sample_dir",
+  "file_count": 2,
+  "files": {
+    "app.conf": {
+      "sha256": "648635beec91bc7280fa5b2f5edfc3d36c89bd3da1233dcb041de33baa6b2c69",
+      "size": 30
+    },
+    "nginx.conf": {
+      "sha256": "9fd9d97b0ba97a135899e4ff391dc4b595f84a31b94fcb863e8085837ba6559b",
+      "size": 15
+    }
+  }
+}

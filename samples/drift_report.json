@@ -1,0 +1,20 @@
+[
+  {
+    "path": "nginx.conf",
+    "status": "MODIFIED",
+    "baseline_sha256": "9fd9d97b0ba97a135899e4ff391dc4b595f84a31b94fcb863e8085837ba6559b",
+    "current_sha256": "8af18fc1a31f18bf8c8a2dd546b6f329acf2779f201db80007d60b6ea1c84a3d"
+  },
+  {
+    "path": "health.sh",
+    "status": "ADDED",
+    "baseline_sha256": "",
+    "current_sha256": "175afb63dade47b5eac2c28a5296703b4b28c07299c7075ae0b078199273e58c"
+  },
+  {
+    "path": "app.conf",
+    "status": "OK",
+    "baseline_sha256": "648635beec91bc7280fa5b2f5edfc3d36c89bd3da1233dcb041de33baa6b2c69",
+    "current_sha256": "648635beec91bc7280fa5b2f5edfc3d36c89bd3da1233dcb041de33baa6b2c69"
+  }
+]
